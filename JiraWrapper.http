@@ -1,0 +1,6 @@
+@JiraWrapper_HostAddress = http://localhost:5078
+
+GET {{JiraWrapper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
